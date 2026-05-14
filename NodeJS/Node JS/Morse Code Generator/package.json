@@ -1,0 +1,17 @@
+{
+  "name": "morse-code-generator",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "inquirer": "^13.3.2",
+    "morse-node": "^0.1.1",
+    "morsejs": "^0.1.4"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "projects",
+  "version": "1.0.0",
+  "description": "small projects",
+  "type": "module",
+  "main": "qrcode.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "dhrishti",
+  "license": "ISC",
+  "dependencies": {
+    "inquirer": "^13.3.2",
+    "qr-image": "^3.2.0"
+  }
+}
